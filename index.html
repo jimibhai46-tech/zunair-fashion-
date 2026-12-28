@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11110f">
+<meta name="description" content="Discover timeless luxury fashion at Zunair Fashion. Premium clothing, accessories and exclusive collections.">
+<title>ZUNAIR FASHION — The Art of Luxury</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --black:#11110f;
+ --dark:#191916;
+ --gold:#c5a46d;
+ --gold-light:#e5cf9e;
+ --cream:#f5f2eb;
+ --white:#fff;
+ --grey:#77766f;
+ --border:#e8e4da;
+ --serif:'Playfair Display',Georgia,serif;
+ --sans:'DM Sans',Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--black)}
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--gold);color:#111}
+
+.announcement{
+ background:var(--black);color:#eee;text-align:center;
+ padding:11px 10px;font-size:10px;letter-spacing:2.5px;
+}
+.announcement span{color:var(--gold-light)}
+
+header{
+ position:sticky;top:0;z-index:30;background:#f5f2ebee;
+ backdrop-filter:blur(15px);border-bottom:1px solid #ded9ce;
+}
+.nav{
+ max-width:1350px;margin:auto;min-height:83px;padding:12px 35px;
+ display:flex;align-items:center;justify-content:space-between;
+}
+.logo{font-family:var(--serif);font-size:27px;letter-spacing:3px;font-weight:600}
+.logo span{color:#ad8950}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:10px;letter-spacing:1.5px;font-weight:600}
+.nav-links a:hover{color:#ad8950}
+.nav-actions{display:flex;align-items:center;gap:21px}
+.icon-btn{border:0;background:none;font-size:20px;color:#222;position:relative}
+.cart-number{
+ position:absolute;top:-9px;right:-11px;background:var(--gold);
+ color:#111;border-radius:50%;font-size:10px;width:17px;height:17px;
+ display:grid;place-items:center;font-weight:bold
+}
+.menu-btn{display:none}
+
+.hero{
+ min-height:670px;position:relative;display:flex;align-items:center;
+ color:white;background:#191713;
+ background-image:linear-gradient(90deg,rgba(13,13,11,.82),rgba(13,13,11,.25)),
+ url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90');
+ background-size:cover;background-position:center 38%;
+}
+.hero-inner{max-width:1350px;width:100%;margin:auto;padding:70px 45px}
+.eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold-light);font-weight:600}
+.hero h1{
+ font-family:var(--serif);font-size:clamp(55px,8vw,105px);
+ line-height:1.04;font-weight:400;max-width:750px;margin:25px 0;
+}
+.hero h1 em{color:var(--gold-light);font-weight:400}
+.hero p{max-width:440px;color:#e5e1d9;line-height:1.9;font-size:13px}
+.primary-btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:15px;
+ padding:17px 28px;background:var(--gold);color:#171511;
+ border:1px solid var(--gold);font-size:10px;letter-spacing:2px;
+ font-weight:700;margin-top:33px;transition:.3s;
+}
+.primary-btn:hover{background:transparent;color:white}
+.hero-note{
+ position:absolute;right:45px;bottom:35px;color:#ddd;
+ font-size:9px;letter-spacing:3px
+}
+
+.trust-strip{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ background:#eae5da;padding:27px 25px;text-align:center;
+}
+.trust-item{font-size:10px;letter-spacing:1px;font-weight:600}
+.trust-item span{display:block;color:#a07d43;font-size:19px;margin-bottom:8px}
+
+.section{max-width:1350px;margin:100px auto;padding:0 35px}
+.section-head{text-align:center;margin-bottom:45px}
+.section-head .eyebrow{color:#a4824d}
+.section-head h2{
+ font-family:var(--serif);font-size:clamp(34px,5vw,51px);
+ font-weight:400;margin:13px 0
+}
+.section-head p{color:var(--grey);font-size:12px;line-height:1.8}
+
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.category-card{height:410px;position:relative;overflow:hidden;background:#ddd}
+.category-card img{
+ width:100%;height:100%;object-fit:cover;transition:transform .8s
+}
+.category-card:hover img{transform:scale(1.07)}
+.category-card:after{
+ content:"";position:absolute;inset:40% 0 0;
+ background:linear-gradient(transparent,rgba(0,0,0,.7))
+}
+.category-content{
+ position:absolute;bottom:27px;left:27px;color:white;z-index:2
+}
+.category-content small{letter-spacing:3px;font-size:9px;color:var(--gold-light)}
+.category-content h3{font-family:var(--serif);font-size:32px;font-weight:400;margin:9px 0}
+.category-content a{font-size:10px;letter-spacing:2px;border-bottom:1px solid var(--gold);padding-bottom:5px}
+
+.collection{background:#eeebe3;padding:85px 0}
+.collection .section{margin:0 auto}
+.shop-toolbar{
+ display:flex;justify-content:space-between;align-items:center;
+ flex-wrap:wrap;gap:15px;margin-bottom:28px
+}
+.search-box{display:flex;background:white;border:1px solid var(--border);padding:0 12px}
+.search-box input{border:0;outline:0;padding:13px 5px;width:190px;font-size:11px}
+.filter-select{padding:13px;background:white;border:1px solid var(--border);font-size:11px}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px 18px}
+.product-card{min-width:0}
+.product-image{height:335px;position:relative;overflow:hidden;background:#e3ded4}
+.product-image img{
+ width:100%;height:100%;object-fit:cover;transition:transform .65s;
+ cursor:pointer
+}
+.product-card:hover .product-image img{transform:scale(1.055)}
+.product-label{
+ position:absolute;top:13px;left:13px;background:#f5f2eb;
+ padding:7px 11px;font-size:8px;letter-spacing:1.5px;font-weight:700
+}
+.quick-add{
+ position:absolute;bottom:12px;left:12px;right:12px;
+ padding:14px;background:#f5f2ebed;border:0;
+ font-size:9px;letter-spacing:2px;font-weight:700;
+ opacity:0;transform:translateY(10px);transition:.3s
+}
+.product-card:hover .quick-add{opacity:1;transform:translateY(0)}
+.product-info{padding:17px 2px}
+.product-category{font-size:9px;letter-spacing:2px;color:#9a8055}
+.product-name{font-family:var(--serif);font-size:17px;margin:8px 0}
+.product-bottom{display:flex;justify-content:space-between;align-items:center}
+.product-price{font-size:12px;font-weight:700}
+.product-rating{font-size:10px;color:#ad8950}
+.product-info .mobile-add{
+ display:none;width:100%;padding:11px;background:var(--black);
+ color:white;border:0;margin-top:10px;font-size:9px;letter-spacing:1px
+}
+
+.story{
+ display:grid;grid-template-columns:1fr 1fr;min-height:550px;
+ background:var(--black);color:white;
+}
+.story-image{min-height:500px}
+.story-image img{width:100%;height:100%;object-fit:cover}
+.story-text{display:flex;flex-direction:column;justify-content:center;padding:65px 12%}
+.story-text .eyebrow{color:var(--gold)}
+.story-text h2{font-family:var(--serif);font-size:clamp(38px,5vw,58px);font-weight:400;line-height:1.2;margin:23px 0}
+.story-text p{font-size:12px;color:#c1bdb4;line-height:2.1}
+.story-text .primary-btn{align-self:flex-start}
+
+.banner{
+ background:linear-gradient(rgba(15,15,13,.65),rgba(15,15,13,.65)),
+ url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=85') center/cover;
+ min-height:340px;display:grid;place-items:center;text-align:center;color:white;padding:35px
+}
+.banner h2{font-family:var(--serif);font-size:clamp(35px,5vw,55px);font-weight:400}
+.banner p{font-size:11px;color:#eee;margin-top:15px;letter-spacing:1px}
+
+.newsletter{text-align:center;padding:90px 20px;background:#eae5da}
+.newsletter h2{font-family:var(--serif);font-size:42px;font-weight:400}
+.newsletter p{font-size:12px;color:var(--grey);margin:12px 0 25px}
+.newsletter form{display:flex;max-width:450px;margin:auto}
+.newsletter input{flex:1;min-width:0;padding:16px;border:1px solid #d3cbbb;background:transparent;outline:none;font-size:11px}
+.newsletter button{background:var(--black);color:white;border:0;padding:0 23px;font-size:9px;letter-spacing:1px}
+
+footer{background:#11110f;color:#eee;padding:70px 35px 25px}
+.footer-grid{
+ max-width:1250px;margin:auto;display:grid;
+ grid-template-columns:2fr 1fr 1fr 1fr;gap:40px
+}
+.footer-brand .logo{font-size:25px}
+.footer-grid h4{font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:20px}
+.footer-grid p,.footer-grid a{font-size:11px;color:#aaa;line-height:2.3}
+.footer-grid a:hover{color:var(--gold)}
+.footer-bottom{
+ max-width:1250px;margin:45px auto 0;border-top:1px solid #333;
+ padding-top:22px;display:flex;justify-content:space-between;
+ color:#888;font-size:9px;letter-spacing:1px
+}
+
+/* Cart */
+.drawer-overlay{
+ position:fixed;inset:0;background:#0008;z-index:60;
+ opacity:0;visibility:hidden;transition:.3s
+}
+.drawer-overlay.open{opacity:1;visibility:visible}
+.drawer{
+ position:absolute;right:0;top:0;width:min(440px,100%);
+ height:100%;background:var(--cream);padding:28px;
+ transform:translateX(100%);transition:.35s;overflow:auto
+}
+.drawer-overlay.open .drawer{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:20px}
+.drawer-head h2{font-family:var(--serif);font-weight:400}
+.close-btn{border:0;background:none;font-size:25px}
+.cart-row{display:flex;gap:15px;padding:20px 0;border-bottom:1px solid var(--border)}
+.cart-row img{width:85px;height:100px;object-fit:cover}
+.cart-row h4{font-family:var(--serif);font-weight:400;margin-bottom:8px}
+.cart-row p{font-size:11px;color:#777;margin-bottom:8px}
+.quantity{display:flex;gap:12px;align-items:center}
+.quantity button{border:1px solid #ccc;background:none;width:24px;height:24px}
+.remove{border:0;background:none;color:#9b694c;font-size:10px;margin-top:9px}
+.cart-summary{padding-top:25px}
+.cart-summary div{display:flex;justify-content:space-between;margin-bottom:18px}
+.cart-summary strong{font-family:var(--serif);font-size:22px;font-weight:400}
+.checkout-btn{
+ width:100%;background:var(--black);color:white;border:0;
+ padding:18px;font-size:10px;letter-spacing:2px;margin-top:12px
+}
+.empty-cart{text-align:center;padding:60px 10px;color:#777;font-size:12px}
+
+/* Product modal */
+.product-modal{
+ position:fixed;inset:0;background:#000a;z-index:70;
+ display:none;align-items:center;justify-content:center;padding:20px
+}
+.product-modal.open{display:flex}
+.modal-content{
+ background:var(--cream);max-width:800px;width:100%;
+ display:grid;grid-template-columns:1fr 1fr;position:relative
+}
+.modal-content img{width:100%;height:440px;object-fit:cover}
+.modal-details{padding:45px 30px;display:flex;flex-direction:column;justify-content:center}
+.modal-details h2{font-family:var(--serif);font-weight:400;font-size:30px;margin:15px 0}
+.modal-details p{font-size:12px;color:#777;line-height:2;margin:15px 0}
+.modal-close{position:absolute;right:15px;top:12px;border:0;background:var(--cream);font-size:25px}
+.toast{
+ position:fixed;bottom:25px;left:50%;transform:translate(-50%,100px);
+ background:var(--black);color:white;padding:15px 24px;
+ font-size:11px;z-index:100;transition:.3s;opacity:0
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+@media(max-width:900px){
+ .nav-links{gap:15px}
+ .product-grid{grid-template-columns:repeat(3,1fr)}
+ .product-image{height:290px}
+ .story-text{padding:45px}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .announcement{font-size:8px;letter-spacing:1.5px}
+ .nav{padding:13px 17px;min-height:70px}
+ .logo{font-size:21px}
+ .menu-btn{display:block}
+ .nav-links{
+  display:none;position:absolute;top:70px;left:0;right:0;
+  background:var(--cream);padding:25px;flex-direction:column;
+  border-bottom:1px solid var(--border)
+ }
+ .nav-links.active{display:flex}
+ .nav-actions{gap:14px}
+ .hero{min-height:580px;background-position:60% center}
+ .hero-inner{padding:50px 23px}
+ .hero h1{font-size:57px}
+ .hero p{font-size:12px}
+ .hero-note{right:20px;bottom:20px}
+ .trust-strip{grid-template-columns:repeat(2,1fr);gap:25px 10px;padding:25px 10px}
+ .trust-item{font-size:9px}
+ .section{margin:70px auto;padding:0 17px}
+ .section-head{margin-bottom:28px}
+ .categories{grid-template-columns:1fr;gap:13px}
+ .category-card{height:340px}
+ .collection{padding:65px 0}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
+ .product-image{height:220px}
+ .product-name{font-size:15px}
+ .product-info{padding:12px 2px}
+ .quick-add{display:none}
+ .product-info .mobile-add{display:block}
+ .shop-toolbar{gap:10px}
+ .search-box{width:100%}
+ .search-box input{width:100%}
+ .filter-select{width:100%}
+ .story{grid-template-columns:1fr}
+ .story-image{min-height:370px;height:370px}
+ .story-text{padding:55px 25px}
+ .newsletter h2{font-size:34px}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
+ .footer-brand{grid-column:1/-1}
+ .footer-bottom{flex-direction:column;gap:12px}
+ .modal-content{grid-template-columns:1fr;max-height:90vh;overflow:auto}
+ .modal-content img{height:260px}
+ .modal-details{padding:25px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+ COMPLIMENTARY DELIVERY ON ORDERS ABOVE <span>RS. 5,000</span>
+</div>
+
+<header>
+<nav class="nav">
+ <a href="#" class="logo">ZUNAIR<span>.</span></a>
+
+ <div class="nav-links" id="navLinks">
+  <a href="#">HOME</a>
+  <a href="#collections">COLLECTIONS</a>
+  <a href="#shop">SHOP</a>
+  <a href="#story">OUR STORY</a>
+  <a href="#contact">CONTACT</a>
+ </div>
+
+ <div class="nav-actions">
+  <button class="icon-btn" onclick="document.getElementById('search').focus();document.getElementById('shop').scrollIntoView()">⌕</button>
+  <button class="icon-btn" onclick="openCart()">
+   ♧ <span class="cart-number" id="cartCount">0</span>
+  </button>
+  <button class="icon-btn menu-btn" onclick="document.getElementById('navLinks').classList.toggle('active')">☰</button>
+ </div>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">THE NEW ERA OF ELEGANCE</div>
+  <h1>Elegance is<br>an <em>Attitude.</em></h1>
+  <p>Discover a world where timeless craftsmanship meets contemporary style. Carefully curated pieces, designed to make every moment unforgettable.</p>
+  <a href="#shop" class="primary-btn">DISCOVER THE COLLECTION <span>→</span></a>
+ </div>
+ <div class="hero-note">DESIGNED FOR THE DISTINCTIVE</div>
+</section>
+
+<div class="trust-strip">
+ <div class="trust-item"><span>✧</span>PREMIUM QUALITY</div>
+ <div class="trust-item"><span>◇</span>CURATED COLLECTIONS</div>
+ <div class="trust-item"><span>♡</span>EXCLUSIVE DESIGNS</div>
+ <div class="trust-item"><span>↗</span>SECURE ORDERING</div>
+</div>
+
+<section class="section" id="collections">
+ <div class="section-head">
+  <div class="eyebrow">CURATED WITH PURPOSE</div>
+  <h2>Explore Our Collections</h2>
+  <p>Find the pieces that speak your language.</p>
+ </div>
+
+ <div class="categories">
+  <a class="category-card" href="#shop" onclick="setCategory('Men')">
+   <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85" alt="Men's collection">
+   <div class="category-content">
+    <small>TIMELESS STYLE</small>
+    <h3>For Him</h3>
+    <span>EXPLORE COLLECTION →</span>
+   </div>
+  </a>
+
+  <a class="category-card" href="#shop" onclick="setCategory('Women')">
+   <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Women's collection">
+   <div class="category-content">
+    <small>EFFORTLESS ELEGANCE</small>
+    <h3>For Her</h3>
+    <span>EXPLORE COLLECTION →</span>
+   </div>
+  </a>
+
+  <a class="category-card" href="#shop" onclick="setCategory('Accessories')">
+   <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Accessories">
+   <div class="category-content">
+    <small>THE FINISHING TOUCH</small>
+    <h3>Accessories</h3>
+    <span>EXPLORE COLLECTION →</span>
+   </div>
+  </a>
+ </div>
+</section>
+
+<div class="collection" id="shop">
+<section class="section">
+ <div class="section-head">
+  <div class="eyebrow">THE SIGNATURE EDIT</div>
+  <h2>Pieces Worth Keeping</h2>
+  <p>Thoughtfully selected essentials for your everyday statement.</p>
+ </div>
+
+ <div class="shop-toolbar">
+  <div style="font-size:11px;letter-spacing:1px" id="resultCount">OUR COLLECTION</div>
+  <div class="search-box">
+   <input id="search" placeholder="Search the collection..." oninput="renderProducts()">
+  </div>
+  <select class="filter-select" id="filter" onchange="renderProducts()">
+   <option value="All">All Collections</option>
+   <option value="Men">Men</option>
+   <option value="Women">Women</option>
+   <option value="Accessories">Accessories</option>
+  </select>
+ </div>
+
+ <div class="product-grid" id="productGrid"></div>
+</section>
+</div>
+
+<section class="story" id="story">
+ <div class="story-image">
+  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85" alt="Luxury fashion boutique">
+ </div>
+ <div class="story-text">
+  <div class="eyebrow">BEYOND FASHION</div>
+  <h2>More Than Style.<br>A Way of Life.</h2>
+  <p>At Zunair, we believe true elegance never asks for attention. It simply earns it. Our collection celebrates confidence, individuality and thoughtful design.</p>
+  <a href="#shop" class="primary-btn">EXPLORE OUR WORLD →</a>
+ </div>
+</section>
+
+<section class="banner">
+ <div>
+  <div class="eyebrow">THE ART OF EVERYDAY LUXURY</div>
+  <h2>Make Every Detail Count.</h2>
+  <p>Elevate your wardrobe. Express your individuality.</p>
+  <a href="#shop" class="primary-btn">SHOP NOW →</a>
+ </div>
+</section>
+
+<section class="newsletter">
+ <div class="eyebrow">A NOTE FROM ZUNAIR</div>
+ <h2>Stay In The Know.</h2>
+ <p>Join our community for collection updates and exclusive offers.</p>
+ <form onsubmit="subscribe(event)">
+  <input type="email" id="email" placeholder="Your email address" required>
+  <button type="submit">SUBSCRIBE →</button>
+ </form>
+</section>
+
+</main>
+
+<footer id="contact">
+<div class="footer-grid">
+ <div class="footer-brand">
+  <a href="#" class="logo">ZUNAIR<span>.</span></a>
+  <p style="max-width:270px;margin-top:20px">
+   A celebration of individuality, refined craftsmanship and timeless elegance. Discover your signature style with us.
+  </p>
+ </div>
+ <div>
+  <h4>EXPLORE</h4>
+  <p><a href="#">Home</a><br><a href="#shop">Shop All</a><br><a href="#collections">Collections</a><br><a href="#story">Our Story</a></p>
+ </div>
+ <div>
+  <h4>INFORMATION</h4>
+  <p><a href="#contact">Contact Us</a><br><a href="#contact">Shipping Policy</a><br><a href="#contact">Returns</a><br><a href="#contact">Privacy Policy</a></p>
+ </div>
+ <div>
+  <h4>GET IN TOUCH</h4>
+  <p>Pakistan<br>hello@zunairfashion.com<br>WhatsApp: +92 300 0000000</p>
+ </div>
+</div>
+<div class="footer-bottom">
+ <span>© 2026 ZUNAIR FASHION. ALL RIGHTS RESERVED.</span>
+ <span>CRAFTED WITH ELEGANCE.</span>
+</div>
+</footer>
+
+<!-- Shopping Cart -->
+<div class="drawer-overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
+ <div class="drawer">
+  <div class="drawer-head">
+   <h2>Your Shopping Bag</h2>
+   <button class="close-btn" onclick="closeCart()">×</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="cart-summary">
+   <div><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div>
+   <p style="font-size:10px;color:#777">Shipping calculated separately.</p>
+   <button class="checkout-btn" onclick="checkout()">PROCEED TO ORDER →</button>
+  </div>
+ </div>
+</div>
+
+<!-- Product Quick View -->
+<div class="product-modal" id="productModal" onclick="if(event.target===this)closeModal()">
+ <div class="modal-content">
+  <button class="modal-close" onclick="closeModal()">×</button>
+  <img id="modalImage" src="" alt="Product">
+  <div class="modal-details">
+   <div class="eyebrow" id="modalCategory"></div>
+   <h2 id="modalName"></h2>
+   <strong id="modalPrice"></strong>
+   <p>A thoughtfully selected piece with refined details and timeless appeal. Discover premium style with Zunair Fashion.</p>
+   <button class="primary-btn" id="modalAdd">ADD TO BAG →</button>
+  </div>
+ </div>
+</div>
+
+<div class="toast" id="toast">Added to your bag.</div>
+
+<script>
+const products = [
+ {id:1,name:"The Signature Blazer",category:"Men",price:8500,label:"BESTSELLER",img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=85"},
+ {id:2,name:"Classic Tailored Shirt",category:"Men",price:3900,label:"NEW ARRIVAL",img:"https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=800&q=85"},
+ {id:3,name:"The Modern Trench Coat",category:"Women",price:9500,label:"EXCLUSIVE",img:"https://images.unsplash.com/photo-1548624149-f6c4e7c7f5e1?w=800&q=85"},
+ {id:4,name:"Evening Elegance Dress",category:"Women",price:7200,label:"BESTSELLER",img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=85"},
+ {id:5,name:"Classic Timepiece",category:"Accessories",price:6500,label:"SIGNATURE",img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=85"},
+ {id:6,name:"Essential Leather Bag",category:"Accessories",price:5800,label:"NEW ARRIVAL",img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=85"},
+ {id:7,name:"Urban Street Sneakers",category:"Men",price:4900,label:"TRENDING",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=85"},
+ {id:8,name:"The Everyday Sunglasses",category:"Accessories",price:2800,label:"ESSENTIAL",img:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=85"}
+];
+
+let cart=[];
+try{cart=JSON.parse(localStorage.getItem("zunair_cart"))||[]}catch(e){cart=[]}
+
+function money(value){
+ return "Rs. "+value.toLocaleString("en-PK");
+}
+
+function renderProducts(){
+ const search=document.getElementById("search").value.toLowerCase();
+ const filter=document.getElementById("filter").value;
+ const list=products.filter(p=>
+  p.name.toLowerCase().includes(search)&&
+  (filter==="All"||p.category===filter)
+ );
+
+ document.getElementById("resultCount").textContent=
+ list.length+" PIECES";
+
+ document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`
+  <article class="product-card">
+   <div class="product-image">
+    <img src="${p.img}" alt="${p.name}" loading="lazy" onclick="showProduct(${p.id})">
+    <span class="product-label">${p.label}</span>
+    <button class="quick-add" onclick="addToCart(${p.id})">ADD TO BAG +</button>
+   </div>
+   <div class="product-info">
+    <div class="product-category">${p.category.toUpperCase()}</div>
+    <div class="product-name">${p.name}</div>
+    <div class="product-bottom">
+     <span class="product-price">${money(p.price)}</span>
+     <span class="product-rating">★★★★★</span>
+    </div>
+    <button class="mobile-add" onclick="addToCart(${p.id})">ADD TO BAG +</button>
+   </div>
+  </article>
+ `).join(""):"<p>No products found. Try another search.</p>";
+}
+
+function setCategory(category){
+ document.getElementById("filter").value=category;
+ renderProducts();
+}
+
+function saveCart(){
+ localStorage.setItem("zunair_cart",JSON.stringify(cart));
+ updateCart();
+}
+
+function addToCart(id){
+ let item=cart.find(x=>x.id===id);
+ if(item)item.qty++;
+ else cart.push({id,qty:1});
+ saveCart();
+ showToast("Added to your shopping bag.");
+}
+
+function updateCart(){
+ document.getElementById("cartCount").textContent=
+ cart.reduce((s,i)=>s+i.qty,0);
+
+ let total=0;
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(i=>{
+  const p=products.find(x=>x.id===i.id);
+  if(!p)return "";
+  total+=p.price*i.qty;
+  return `
+   <div class="cart-row">
+    <img src="${p.img}" alt="${p.name}">
+    <div style="flex:1">
+     <h4>${p.name}</h4>
+     <p>${money(p.price)}</p>
+     <div class="quantity">
+      <button onclick="changeQty(${p.id},-1)">−</button>
+      <span>${i.qty}</span>
+      <button onclick="changeQty(${p.id},1)">+</button>
+     </div>
+     <button class="remove" onclick="removeItem(${p.id})">REMOVE</button>
+    </div>
+   </div>`;
+ }).join(""):`<div class="empty-cart">Your shopping bag is currently empty.<br><br>Discover something beautiful.</div>`;
+
+ document.getElementById("cartTotal").textContent=money(total);
+}
+
+function changeQty(id,amount){
+ const item=cart.find(i=>i.id===id);
+ if(!item)return;
+ item.qty+=amount;
+ if(item.qty<=0)cart=cart.filter(i=>i.id!==id);
+ saveCart();
+}
+
+function removeItem(id){
+ cart=cart.filter(i=>i.id!==id);
+ saveCart();
+}
+
+function openCart(){
+ document.getElementById("cartOverlay").classList.add("open");
+}
+function closeCart(){
+ document.getElementById("cartOverlay").classList.remove("open");
+}
+
+function showProduct(id){
+ const p=products.find(x=>x.id===id);
+ document.getElementById("modalImage").src=p.img;
+ document.getElementById("modalName").textContent=p.name;
+ document.getElementById("modalCategory").textContent=p.category;
+ document.getElementById("modalPrice").textContent=money(p.price);
+ document.getElementById("modalAdd").onclick=()=>{
+  addToCart(id);closeModal();
+ };
+ document.getElementById("productModal").classList.add("open");
+}
+function closeModal(){
+ document.getElementById("productModal").classList.remove("open");
+}
+
+function checkout(){
+ if(!cart.length){
+  showToast("Your bag is empty.");
+  return;
+ }
+
+ // Replace with the store owner's WhatsApp number.
+ const phone="923000000000";
+ const lines=cart.map(i=>{
+  const p=products.find(x=>x.id===i.id);
+  return `${p.name} x ${i.qty} - ${money(p.price*i.qty)}`;
+ });
+ const total=cart.reduce((s,i)=>s+products.find(p=>p.id===i.id).price*i.qty,0);
+ const message="Hello Zunair Fashion! I would like to place an order:\n\n"+
+ lines.join("\n")+"\n\nTotal: "+money(total)+
+ "\n\nPlease confirm my order.";
+ window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+}
+
+let toastTimer;
+function showToast(message){
+ const toast=document.getElementById("toast");
+ toast.textContent=message;
+ toast.classList.add("show");
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>toast.classList.remove("show"),2500);
+}
+
+function subscribe(event){
+ event.preventDefault();
+ showToast("Thank you for joining Zunair!");
+ document.getElementById("email").value="";
+}
+
+renderProducts();
+updateCart();
+</script>
+</body>
+</html>
