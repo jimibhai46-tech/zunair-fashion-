@@ -3,682 +3,598 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#11110f">
-<meta name="description" content="Discover timeless luxury fashion at Zunair Fashion. Premium clothing, accessories and exclusive collections.">
-<title>ZUNAIR FASHION — The Art of Luxury</title>
+<meta name="description" content="Discover premium fashion at Zunair Fashion. Shop modern styles and timeless collections.">
+<meta name="theme-color" content="#111111">
+<title>Zunair Fashion | Premium Clothing Store</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
- --black:#11110f;
- --dark:#191916;
- --gold:#c5a46d;
- --gold-light:#e5cf9e;
- --cream:#f5f2eb;
+:root{
+ --black:#111;
+ --gold:#c5a15c;
+ --cream:#f8f6f1;
  --white:#fff;
- --grey:#77766f;
- --border:#e8e4da;
- --serif:'Playfair Display',Georgia,serif;
- --sans:'DM Sans',Arial,sans-serif;
+ --muted:#777;
+ --border:#e9e5dc;
 }
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--cream);color:var(--black)}
-button,input,select{font:inherit}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--black)}
+button,input,textarea,select{font:inherit}
 button{cursor:pointer}
 a{text-decoration:none;color:inherit}
-img{display:block;max-width:100%}
-::selection{background:var(--gold);color:#111}
-
-.announcement{
- background:var(--black);color:#eee;text-align:center;
- padding:11px 10px;font-size:10px;letter-spacing:2.5px;
-}
-.announcement span{color:var(--gold-light)}
-
-header{
- position:sticky;top:0;z-index:30;background:#f5f2ebee;
- backdrop-filter:blur(15px);border-bottom:1px solid #ded9ce;
-}
-.nav{
- max-width:1350px;margin:auto;min-height:83px;padding:12px 35px;
- display:flex;align-items:center;justify-content:space-between;
-}
-.logo{font-family:var(--serif);font-size:27px;letter-spacing:3px;font-weight:600}
-.logo span{color:#ad8950}
-.nav-links{display:flex;gap:32px;align-items:center}
-.nav-links a{font-size:10px;letter-spacing:1.5px;font-weight:600}
-.nav-links a:hover{color:#ad8950}
-.nav-actions{display:flex;align-items:center;gap:21px}
-.icon-btn{border:0;background:none;font-size:20px;color:#222;position:relative}
-.cart-number{
- position:absolute;top:-9px;right:-11px;background:var(--gold);
- color:#111;border-radius:50%;font-size:10px;width:17px;height:17px;
- display:grid;place-items:center;font-weight:bold
-}
-.menu-btn{display:none}
-
-.hero{
- min-height:670px;position:relative;display:flex;align-items:center;
- color:white;background:#191713;
- background-image:linear-gradient(90deg,rgba(13,13,11,.82),rgba(13,13,11,.25)),
- url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90');
- background-size:cover;background-position:center 38%;
-}
-.hero-inner{max-width:1350px;width:100%;margin:auto;padding:70px 45px}
-.eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold-light);font-weight:600}
-.hero h1{
- font-family:var(--serif);font-size:clamp(55px,8vw,105px);
- line-height:1.04;font-weight:400;max-width:750px;margin:25px 0;
-}
-.hero h1 em{color:var(--gold-light);font-weight:400}
-.hero p{max-width:440px;color:#e5e1d9;line-height:1.9;font-size:13px}
-.primary-btn{
- display:inline-flex;align-items:center;justify-content:center;gap:15px;
- padding:17px 28px;background:var(--gold);color:#171511;
- border:1px solid var(--gold);font-size:10px;letter-spacing:2px;
- font-weight:700;margin-top:33px;transition:.3s;
-}
-.primary-btn:hover{background:transparent;color:white}
-.hero-note{
- position:absolute;right:45px;bottom:35px;color:#ddd;
- font-size:9px;letter-spacing:3px
-}
-
-.trust-strip{
- display:grid;grid-template-columns:repeat(4,1fr);
- background:#eae5da;padding:27px 25px;text-align:center;
-}
-.trust-item{font-size:10px;letter-spacing:1px;font-weight:600}
-.trust-item span{display:block;color:#a07d43;font-size:19px;margin-bottom:8px}
-
-.section{max-width:1350px;margin:100px auto;padding:0 35px}
-.section-head{text-align:center;margin-bottom:45px}
-.section-head .eyebrow{color:#a4824d}
-.section-head h2{
- font-family:var(--serif);font-size:clamp(34px,5vw,51px);
- font-weight:400;margin:13px 0
-}
-.section-head p{color:var(--grey);font-size:12px;line-height:1.8}
-
-.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.category-card{height:410px;position:relative;overflow:hidden;background:#ddd}
-.category-card img{
- width:100%;height:100%;object-fit:cover;transition:transform .8s
-}
-.category-card:hover img{transform:scale(1.07)}
-.category-card:after{
- content:"";position:absolute;inset:40% 0 0;
- background:linear-gradient(transparent,rgba(0,0,0,.7))
-}
-.category-content{
- position:absolute;bottom:27px;left:27px;color:white;z-index:2
-}
-.category-content small{letter-spacing:3px;font-size:9px;color:var(--gold-light)}
-.category-content h3{font-family:var(--serif);font-size:32px;font-weight:400;margin:9px 0}
-.category-content a{font-size:10px;letter-spacing:2px;border-bottom:1px solid var(--gold);padding-bottom:5px}
-
-.collection{background:#eeebe3;padding:85px 0}
-.collection .section{margin:0 auto}
-.shop-toolbar{
- display:flex;justify-content:space-between;align-items:center;
- flex-wrap:wrap;gap:15px;margin-bottom:28px
-}
-.search-box{display:flex;background:white;border:1px solid var(--border);padding:0 12px}
-.search-box input{border:0;outline:0;padding:13px 5px;width:190px;font-size:11px}
-.filter-select{padding:13px;background:white;border:1px solid var(--border);font-size:11px}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px 18px}
-.product-card{min-width:0}
-.product-image{height:335px;position:relative;overflow:hidden;background:#e3ded4}
-.product-image img{
- width:100%;height:100%;object-fit:cover;transition:transform .65s;
- cursor:pointer
-}
-.product-card:hover .product-image img{transform:scale(1.055)}
-.product-label{
- position:absolute;top:13px;left:13px;background:#f5f2eb;
- padding:7px 11px;font-size:8px;letter-spacing:1.5px;font-weight:700
-}
-.quick-add{
- position:absolute;bottom:12px;left:12px;right:12px;
- padding:14px;background:#f5f2ebed;border:0;
- font-size:9px;letter-spacing:2px;font-weight:700;
- opacity:0;transform:translateY(10px);transition:.3s
-}
-.product-card:hover .quick-add{opacity:1;transform:translateY(0)}
-.product-info{padding:17px 2px}
-.product-category{font-size:9px;letter-spacing:2px;color:#9a8055}
-.product-name{font-family:var(--serif);font-size:17px;margin:8px 0}
-.product-bottom{display:flex;justify-content:space-between;align-items:center}
-.product-price{font-size:12px;font-weight:700}
-.product-rating{font-size:10px;color:#ad8950}
-.product-info .mobile-add{
- display:none;width:100%;padding:11px;background:var(--black);
- color:white;border:0;margin-top:10px;font-size:9px;letter-spacing:1px
-}
-
-.story{
- display:grid;grid-template-columns:1fr 1fr;min-height:550px;
- background:var(--black);color:white;
-}
-.story-image{min-height:500px}
-.story-image img{width:100%;height:100%;object-fit:cover}
-.story-text{display:flex;flex-direction:column;justify-content:center;padding:65px 12%}
-.story-text .eyebrow{color:var(--gold)}
-.story-text h2{font-family:var(--serif);font-size:clamp(38px,5vw,58px);font-weight:400;line-height:1.2;margin:23px 0}
-.story-text p{font-size:12px;color:#c1bdb4;line-height:2.1}
-.story-text .primary-btn{align-self:flex-start}
-
-.banner{
- background:linear-gradient(rgba(15,15,13,.65),rgba(15,15,13,.65)),
- url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=85') center/cover;
- min-height:340px;display:grid;place-items:center;text-align:center;color:white;padding:35px
-}
-.banner h2{font-family:var(--serif);font-size:clamp(35px,5vw,55px);font-weight:400}
-.banner p{font-size:11px;color:#eee;margin-top:15px;letter-spacing:1px}
-
-.newsletter{text-align:center;padding:90px 20px;background:#eae5da}
-.newsletter h2{font-family:var(--serif);font-size:42px;font-weight:400}
-.newsletter p{font-size:12px;color:var(--grey);margin:12px 0 25px}
-.newsletter form{display:flex;max-width:450px;margin:auto}
-.newsletter input{flex:1;min-width:0;padding:16px;border:1px solid #d3cbbb;background:transparent;outline:none;font-size:11px}
-.newsletter button{background:var(--black);color:white;border:0;padding:0 23px;font-size:9px;letter-spacing:1px}
-
-footer{background:#11110f;color:#eee;padding:70px 35px 25px}
-.footer-grid{
- max-width:1250px;margin:auto;display:grid;
- grid-template-columns:2fr 1fr 1fr 1fr;gap:40px
-}
-.footer-brand .logo{font-size:25px}
-.footer-grid h4{font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:20px}
-.footer-grid p,.footer-grid a{font-size:11px;color:#aaa;line-height:2.3}
-.footer-grid a:hover{color:var(--gold)}
-.footer-bottom{
- max-width:1250px;margin:45px auto 0;border-top:1px solid #333;
- padding-top:22px;display:flex;justify-content:space-between;
- color:#888;font-size:9px;letter-spacing:1px
-}
-
-/* Cart */
-.drawer-overlay{
- position:fixed;inset:0;background:#0008;z-index:60;
- opacity:0;visibility:hidden;transition:.3s
-}
-.drawer-overlay.open{opacity:1;visibility:visible}
-.drawer{
- position:absolute;right:0;top:0;width:min(440px,100%);
- height:100%;background:var(--cream);padding:28px;
- transform:translateX(100%);transition:.35s;overflow:auto
-}
-.drawer-overlay.open .drawer{transform:translateX(0)}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:20px}
-.drawer-head h2{font-family:var(--serif);font-weight:400}
-.close-btn{border:0;background:none;font-size:25px}
-.cart-row{display:flex;gap:15px;padding:20px 0;border-bottom:1px solid var(--border)}
-.cart-row img{width:85px;height:100px;object-fit:cover}
-.cart-row h4{font-family:var(--serif);font-weight:400;margin-bottom:8px}
-.cart-row p{font-size:11px;color:#777;margin-bottom:8px}
-.quantity{display:flex;gap:12px;align-items:center}
-.quantity button{border:1px solid #ccc;background:none;width:24px;height:24px}
-.remove{border:0;background:none;color:#9b694c;font-size:10px;margin-top:9px}
-.cart-summary{padding-top:25px}
-.cart-summary div{display:flex;justify-content:space-between;margin-bottom:18px}
-.cart-summary strong{font-family:var(--serif);font-size:22px;font-weight:400}
-.checkout-btn{
- width:100%;background:var(--black);color:white;border:0;
- padding:18px;font-size:10px;letter-spacing:2px;margin-top:12px
-}
-.empty-cart{text-align:center;padding:60px 10px;color:#777;font-size:12px}
-
-/* Product modal */
-.product-modal{
- position:fixed;inset:0;background:#000a;z-index:70;
- display:none;align-items:center;justify-content:center;padding:20px
-}
-.product-modal.open{display:flex}
-.modal-content{
- background:var(--cream);max-width:800px;width:100%;
- display:grid;grid-template-columns:1fr 1fr;position:relative
-}
-.modal-content img{width:100%;height:440px;object-fit:cover}
-.modal-details{padding:45px 30px;display:flex;flex-direction:column;justify-content:center}
-.modal-details h2{font-family:var(--serif);font-weight:400;font-size:30px;margin:15px 0}
-.modal-details p{font-size:12px;color:#777;line-height:2;margin:15px 0}
-.modal-close{position:absolute;right:15px;top:12px;border:0;background:var(--cream);font-size:25px}
-.toast{
- position:fixed;bottom:25px;left:50%;transform:translate(-50%,100px);
- background:var(--black);color:white;padding:15px 24px;
- font-size:11px;z-index:100;transition:.3s;opacity:0
-}
-.toast.show{transform:translate(-50%,0);opacity:1}
-
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:auto}
+.topbar{background:var(--black);color:#eee;text-align:center;padding:9px;font-size:11px;letter-spacing:1.5px}
+header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--border)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:3px;font-weight:bold}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:25px;align-items:center;font-size:12px;font-weight:700;letter-spacing:1px}
+.navlinks a:hover{color:var(--gold)}
+.navright{display:flex;align-items:center;gap:15px}
+.iconbtn{border:0;background:none;font-size:19px;position:relative}
+.cartcount{position:absolute;top:-9px;right:-10px;background:var(--gold);color:#111;border-radius:50%;font-size:10px;width:17px;height:17px;display:grid;place-items:center}
+.menuBtn{display:none}
+.hero{min-height:570px;background:linear-gradient(90deg,#000c,#0003),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1800') center/cover;display:flex;align-items:center;color:#fff}
+.heroContent{max-width:650px;padding:85px 0}
+.eyebrow{font-size:11px;letter-spacing:4px;color:var(--gold);font-weight:700;margin-bottom:18px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(43px,7vw,78px);line-height:1.08;margin-bottom:20px}
+.hero p{color:#eee;line-height:1.8;max-width:450px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:14px 23px;border:1px solid var(--gold);font-size:11px;font-weight:700;letter-spacing:1.5px;transition:.25s}
+.btn:hover{background:#111;color:#fff;border-color:#111}
+.btn.dark{background:#111;color:#fff;border-color:#111}
+.btn.dark:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.section{padding:75px 0}
+.sectionHead{text-align:center;margin-bottom:38px}
+.sectionHead .eyebrow{margin-bottom:10px}
+.sectionHead h2{font:600 clamp(30px,4vw,43px) 'Playfair Display',serif}
+.sectionHead p{color:var(--muted);font-size:13px;margin-top:10px}
+.features{background:#fff;border-bottom:1px solid var(--border)}
+.featureGrid{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0;gap:15px}
+.feature{text-align:center;font-size:12px}
+.feature b{display:block;margin-bottom:5px;font-size:13px}
+.feature span{color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.category{height:310px;position:relative;overflow:hidden;background:#ddd}
+.category img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.category:hover img{transform:scale(1.06)}
+.categoryInfo{position:absolute;inset:auto 0 0;padding:50px 20px 22px;background:linear-gradient(transparent,#000b);color:white}
+.categoryInfo h3{font:25px 'Playfair Display',serif;margin-bottom:8px}
+.categoryInfo a{font-size:11px;letter-spacing:2px;color:#e4c789}
+.shopTools{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px}
+.search{padding:13px 15px;border:1px solid var(--border);background:#fff;min-width:230px;outline:none}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{background:white;border:1px solid var(--border);padding:10px 15px;font-size:11px}
+.filter.active,.filter:hover{background:#111;color:white;border-color:#111}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.product{background:#fff;position:relative}
+.productImage{height:290px;overflow:hidden;position:relative;background:#eee}
+.productImage img{height:100%;width:100%;object-fit:cover;transition:.4s}
+.product:hover .productImage img{transform:scale(1.05)}
+.tag{position:absolute;top:12px;left:12px;background:var(--gold);padding:6px 9px;font-size:9px;letter-spacing:1px}
+.quick{position:absolute;bottom:12px;left:12px;right:12px;background:#fff;border:0;padding:12px;font-size:10px;font-weight:700;opacity:0;transition:.2s}
+.product:hover .quick{opacity:1}
+.productInfo{padding:16px}
+.productInfo h3{font-size:14px;margin-bottom:8px}
+.price{font-weight:700;color:#98733a;font-size:14px}
+.oldprice{text-decoration:line-through;color:#999;font-size:11px;margin-left:7px}
+.productActions{display:flex;gap:8px;margin-top:13px}
+.productActions button{flex:1;padding:11px 5px;font-size:10px;font-weight:700;border:1px solid #111;background:#111;color:#fff}
+.productActions button:hover{background:var(--gold);color:#111;border-color:var(--gold)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.story img{width:100%;height:450px;object-fit:cover}
+.story h2{font:600 42px 'Playfair Display',serif;margin:12px 0 20px}
+.story p{color:var(--muted);line-height:1.9;font-size:14px;margin-bottom:20px}
+.promo{background:#171717;color:white;text-align:center;padding:65px 20px}
+.promo h2{font:40px 'Playfair Display',serif;margin-bottom:12px}
+.promo p{color:#ccc;margin-bottom:23px;font-size:13px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{background:#fff;padding:25px;border:1px solid var(--border)}
+.stars{color:#b58b42;letter-spacing:3px;margin-bottom:13px}
+.review p{font-size:13px;color:#666;line-height:1.8}
+.review b{display:block;margin-top:18px;font-size:12px}
+.newsletter{background:#eee9df;padding:55px 20px;text-align:center}
+.newsletter h2{font:32px 'Playfair Display',serif;margin-bottom:10px}
+.newsletter p{font-size:13px;color:#666;margin-bottom:20px}
+.newsletter form{display:flex;max-width:480px;margin:auto}
+.newsletter input{flex:1;min-width:0;padding:14px;border:1px solid #ddd;outline:none}
+.newsletter button{border:0}
+footer{background:#111;color:#ddd;padding:55px 0 20px}
+.footerGrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px}
+footer h3{color:var(--gold);font:22px 'Playfair Display',serif;margin-bottom:17px}
+footer h4{color:white;font-size:12px;letter-spacing:1px;margin-bottom:17px}
+footer p,footer a{display:block;color:#aaa;font-size:12px;line-height:2.1}
+footer a:hover{color:var(--gold)}
+.copyright{border-top:1px solid #333;margin-top:35px;padding-top:20px;text-align:center;color:#888;font-size:11px}
+.page{display:none;min-height:55vh;padding:65px 0}
+.page.active{display:block}
+.page h1{font:42px 'Playfair Display',serif;margin-bottom:20px}
+.page h2{font:25px 'Playfair Display',serif;margin:28px 0 10px}
+.page p,.page li{font-size:14px;color:#666;line-height:1.9;margin-bottom:12px}
+.page ul{padding-left:22px}
+.page a{color:#98733a;text-decoration:underline}
+.cartDrawer{position:fixed;right:-440px;top:0;height:100%;width:min(420px,100%);background:#fff;z-index:50;box-shadow:-5px 0 30px #0002;padding:25px;transition:.3s;overflow:auto}
+.cartDrawer.open{right:0}
+.drawerHead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;padding-bottom:18px}
+.drawerHead h2{font:25px 'Playfair Display',serif}
+.close{border:0;background:none;font-size:25px}
+.cartLine{display:flex;gap:13px;padding:17px 0;border-bottom:1px solid #eee}
+.cartLine img{width:75px;height:85px;object-fit:cover}
+.cartLine h4{font-size:13px;margin:5px 0}
+.cartLine p{font-size:12px;color:#98733a}
+.qty{display:flex;align-items:center;gap:10px;margin-top:8px}
+.qty button{width:25px;height:25px;border:1px solid #ddd;background:#fff}
+.remove{border:0;background:none;color:#a33;font-size:11px;margin-left:10px}
+.cartTotal{display:flex;justify-content:space-between;font-weight:bold;padding:20px 0}
+.cartDrawer .btn{width:100%;text-align:center}
+.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:40}
+.overlay.show{display:block}
+.modal{display:none;position:fixed;inset:0;z-index:60;background:#0009;align-items:center;justify-content:center;padding:15px}
+.modal.show{display:flex}
+.modalBox{background:white;padding:25px;max-width:750px;width:100%;max-height:90vh;overflow:auto;position:relative}
+.modalContent{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.modalContent img{width:100%;height:350px;object-fit:cover}
+.modalContent h2{font:30px 'Playfair Display',serif;margin:12px 0}
+.modalContent p{font-size:13px;color:#666;line-height:1.7;margin:12px 0}
+.formBox{max-width:700px;background:#fff;padding:30px;margin:20px auto}
+.formBox label{display:block;font-size:12px;font-weight:bold;margin:13px 0 6px}
+.formBox input,.formBox textarea,.formBox select{width:100%;padding:13px;border:1px solid #ddd;outline:none;background:#fff}
+.formBox textarea{height:95px}
+.formBox .btn{width:100%;margin-top:20px}
+.faqItem{background:white;padding:18px;margin:10px 0;border:1px solid var(--border)}
+.faqItem summary{cursor:pointer;font-weight:700;font-size:14px}
+.faqItem p{margin:12px 0 0}
+.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#111;color:white;padding:13px 22px;z-index:100;display:none;font-size:13px}
+.toast.show{display:block}
+.backtop{position:fixed;bottom:20px;right:20px;background:#111;color:white;border:0;width:40px;height:40px;z-index:15}
+.empty{text-align:center;padding:35px;color:#777}
 @media(max-width:900px){
- .nav-links{gap:15px}
- .product-grid{grid-template-columns:repeat(3,1fr)}
- .product-image{height:290px}
- .story-text{padding:45px}
- .footer-grid{grid-template-columns:1fr 1fr}
+ .products{grid-template-columns:repeat(2,1fr)}
+ .footerGrid{grid-template-columns:1fr 1fr}
+ .story{gap:25px}
 }
-@media(max-width:600px){
- .announcement{font-size:8px;letter-spacing:1.5px}
- .nav{padding:13px 17px;min-height:70px}
- .logo{font-size:21px}
- .menu-btn{display:block}
- .nav-links{
-  display:none;position:absolute;top:70px;left:0;right:0;
-  background:var(--cream);padding:25px;flex-direction:column;
-  border-bottom:1px solid var(--border)
- }
- .nav-links.active{display:flex}
- .nav-actions{gap:14px}
- .hero{min-height:580px;background-position:60% center}
- .hero-inner{padding:50px 23px}
- .hero h1{font-size:57px}
- .hero p{font-size:12px}
- .hero-note{right:20px;bottom:20px}
- .trust-strip{grid-template-columns:repeat(2,1fr);gap:25px 10px;padding:25px 10px}
- .trust-item{font-size:9px}
- .section{margin:70px auto;padding:0 17px}
- .section-head{margin-bottom:28px}
- .categories{grid-template-columns:1fr;gap:13px}
- .category-card{height:340px}
- .collection{padding:65px 0}
- .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
- .product-image{height:220px}
- .product-name{font-size:15px}
- .product-info{padding:12px 2px}
- .quick-add{display:none}
- .product-info .mobile-add{display:block}
- .shop-toolbar{gap:10px}
- .search-box{width:100%}
- .search-box input{width:100%}
- .filter-select{width:100%}
+@media(max-width:650px){
+ .nav{height:65px}
+ .menuBtn{display:block}
+ .navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}
+ .navlinks.open{display:flex}
+ .hero{min-height:500px}
+ .featureGrid{grid-template-columns:repeat(2,1fr)}
+ .categories{grid-template-columns:1fr}
+ .category{height:260px}
+ .products{gap:12px}
+ .productImage{height:210px}
+ .productInfo{padding:11px}
+ .quick{opacity:1}
  .story{grid-template-columns:1fr}
- .story-image{min-height:370px;height:370px}
- .story-text{padding:55px 25px}
- .newsletter h2{font-size:34px}
- .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
- .footer-brand{grid-column:1/-1}
- .footer-bottom{flex-direction:column;gap:12px}
- .modal-content{grid-template-columns:1fr;max-height:90vh;overflow:auto}
- .modal-content img{height:260px}
- .modal-details{padding:25px}
+ .story img{height:300px}
+ .reviews{grid-template-columns:1fr}
+ .footerGrid{grid-template-columns:1fr 1fr;gap:25px}
+ .section{padding:50px 0}
+ .modalContent{grid-template-columns:1fr}
+ .modalContent img{height:230px}
+ .logo{font-size:19px}
 }
 </style>
 </head>
 
 <body>
-
-<div class="announcement">
- COMPLIMENTARY DELIVERY ON ORDERS ABOVE <span>RS. 5,000</span>
-</div>
+<div class="topbar">WELCOME TO ZUNAIR FASHION — PREMIUM STYLE, EVERY DAY</div>
 
 <header>
-<nav class="nav">
- <a href="#" class="logo">ZUNAIR<span>.</span></a>
-
- <div class="nav-links" id="navLinks">
-  <a href="#">HOME</a>
-  <a href="#collections">COLLECTIONS</a>
-  <a href="#shop">SHOP</a>
-  <a href="#story">OUR STORY</a>
-  <a href="#contact">CONTACT</a>
- </div>
-
- <div class="nav-actions">
-  <button class="icon-btn" onclick="document.getElementById('search').focus();document.getElementById('shop').scrollIntoView()">⌕</button>
-  <button class="icon-btn" onclick="openCart()">
-   ♧ <span class="cart-number" id="cartCount">0</span>
-  </button>
-  <button class="icon-btn menu-btn" onclick="document.getElementById('navLinks').classList.toggle('active')">☰</button>
- </div>
+<div class="container nav">
+<a href="#home" class="logo">ZUNAIR <span>FASHION</span></a>
+<nav class="navlinks" id="navlinks">
+<a href="#home">HOME</a>
+<a href="#shop">SHOP</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
 </nav>
+<div class="navright">
+<button class="iconbtn menuBtn" onclick="toggleMenu()">☰</button>
+<button class="iconbtn" onclick="openCart()">🛍 <span class="cartcount" id="cartCount">0</span></button>
+</div>
+</div>
 </header>
 
-<main>
-
-<section class="hero">
- <div class="hero-inner">
-  <div class="eyebrow">THE NEW ERA OF ELEGANCE</div>
-  <h1>Elegance is<br>an <em>Attitude.</em></h1>
-  <p>Discover a world where timeless craftsmanship meets contemporary style. Carefully curated pieces, designed to make every moment unforgettable.</p>
-  <a href="#shop" class="primary-btn">DISCOVER THE COLLECTION <span>→</span></a>
- </div>
- <div class="hero-note">DESIGNED FOR THE DISTINCTIVE</div>
-</section>
-
-<div class="trust-strip">
- <div class="trust-item"><span>✧</span>PREMIUM QUALITY</div>
- <div class="trust-item"><span>◇</span>CURATED COLLECTIONS</div>
- <div class="trust-item"><span>♡</span>EXCLUSIVE DESIGNS</div>
- <div class="trust-item"><span>↗</span>SECURE ORDERING</div>
+<main id="homePage">
+<section class="hero" id="home">
+<div class="container">
+<div class="heroContent">
+<div class="eyebrow">THE NEW COLLECTION</div>
+<h1>STYLE THAT<br>DEFINES YOU.</h1>
+<p>Discover thoughtfully selected fashion pieces that bring confidence, elegance and timeless style to your everyday wardrobe.</p>
+<a href="#shop" class="btn">EXPLORE COLLECTION</a>
 </div>
-
-<section class="section" id="collections">
- <div class="section-head">
-  <div class="eyebrow">CURATED WITH PURPOSE</div>
-  <h2>Explore Our Collections</h2>
-  <p>Find the pieces that speak your language.</p>
- </div>
-
- <div class="categories">
-  <a class="category-card" href="#shop" onclick="setCategory('Men')">
-   <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85" alt="Men's collection">
-   <div class="category-content">
-    <small>TIMELESS STYLE</small>
-    <h3>For Him</h3>
-    <span>EXPLORE COLLECTION →</span>
-   </div>
-  </a>
-
-  <a class="category-card" href="#shop" onclick="setCategory('Women')">
-   <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Women's collection">
-   <div class="category-content">
-    <small>EFFORTLESS ELEGANCE</small>
-    <h3>For Her</h3>
-    <span>EXPLORE COLLECTION →</span>
-   </div>
-  </a>
-
-  <a class="category-card" href="#shop" onclick="setCategory('Accessories')">
-   <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Accessories">
-   <div class="category-content">
-    <small>THE FINISHING TOUCH</small>
-    <h3>Accessories</h3>
-    <span>EXPLORE COLLECTION →</span>
-   </div>
-  </a>
- </div>
+</div>
 </section>
 
-<div class="collection" id="shop">
+<section class="features">
+<div class="container featureGrid">
+<div class="feature"><b>✦ Premium Style</b><span>Carefully selected looks</span></div>
+<div class="feature"><b>↗ Easy Ordering</b><span>Simple WhatsApp checkout</span></div>
+<div class="feature"><b>◇ Customer Care</b><span>Here to help you</span></div>
+<div class="feature"><b>♡ Modern Fashion</b><span>Style for every day</span></div>
+</div>
+</section>
+
 <section class="section">
- <div class="section-head">
-  <div class="eyebrow">THE SIGNATURE EDIT</div>
-  <h2>Pieces Worth Keeping</h2>
-  <p>Thoughtfully selected essentials for your everyday statement.</p>
- </div>
-
- <div class="shop-toolbar">
-  <div style="font-size:11px;letter-spacing:1px" id="resultCount">OUR COLLECTION</div>
-  <div class="search-box">
-   <input id="search" placeholder="Search the collection..." oninput="renderProducts()">
-  </div>
-  <select class="filter-select" id="filter" onchange="renderProducts()">
-   <option value="All">All Collections</option>
-   <option value="Men">Men</option>
-   <option value="Women">Women</option>
-   <option value="Accessories">Accessories</option>
-  </select>
- </div>
-
- <div class="product-grid" id="productGrid"></div>
-</section>
+<div class="container">
+<div class="sectionHead"><div class="eyebrow">SHOP BY STYLE</div><h2>Explore Collections</h2><p>Find the style that speaks to you.</p></div>
+<div class="categories">
+<a href="#shop" class="category" onclick="setCategory('Men')">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800" alt="Men fashion">
+<div class="categoryInfo"><h3>Men's Collection</h3><span>SHOP NOW →</span></div>
+</a>
+<a href="#shop" class="category" onclick="setCategory('Women')">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Women fashion">
+<div class="categoryInfo"><h3>Women's Collection</h3><span>SHOP NOW →</span></div>
+</a>
+<a href="#shop" class="category" onclick="setCategory('Accessories')">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Accessories">
+<div class="categoryInfo"><h3>Accessories</h3><span>SHOP NOW →</span></div>
+</a>
 </div>
-
-<section class="story" id="story">
- <div class="story-image">
-  <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85" alt="Luxury fashion boutique">
- </div>
- <div class="story-text">
-  <div class="eyebrow">BEYOND FASHION</div>
-  <h2>More Than Style.<br>A Way of Life.</h2>
-  <p>At Zunair, we believe true elegance never asks for attention. It simply earns it. Our collection celebrates confidence, individuality and thoughtful design.</p>
-  <a href="#shop" class="primary-btn">EXPLORE OUR WORLD →</a>
- </div>
+</div>
 </section>
 
-<section class="banner">
- <div>
-  <div class="eyebrow">THE ART OF EVERYDAY LUXURY</div>
-  <h2>Make Every Detail Count.</h2>
-  <p>Elevate your wardrobe. Express your individuality.</p>
-  <a href="#shop" class="primary-btn">SHOP NOW →</a>
- </div>
+<section class="section" id="shop">
+<div class="container">
+<div class="sectionHead"><div class="eyebrow">OUR PRODUCTS</div><h2>Featured Collection</h2><p>Explore our latest fashion picks.</p></div>
+<div class="shopTools">
+<input class="search" id="searchInput" placeholder="Search products..." oninput="renderProducts()">
+<div class="filters">
+<button class="filter active" onclick="setCategory('All',this)">All</button>
+<button class="filter" onclick="setCategory('Men',this)">Men</button>
+<button class="filter" onclick="setCategory('Women',this)">Women</button>
+<button class="filter" onclick="setCategory('Accessories',this)">Accessories</button>
+</div>
+</div>
+<div class="products" id="productGrid"></div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container story">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000" alt="Zunair Fashion collection">
+<div>
+<div class="eyebrow">OUR STORY</div>
+<h2>Fashion With A Purpose</h2>
+<p>Welcome to Zunair Fashion, a modern fashion destination created for people who appreciate style, comfort and confidence.</p>
+<p>Our vision is to make discovering your personal style simple and enjoyable. We believe great fashion is not just about what you wear — it is about how you feel.</p>
+<a class="btn dark" href="#shop">DISCOVER OUR COLLECTION</a>
+</div>
+</div>
+</section>
+
+<section class="promo">
+<div class="eyebrow">YOUR STYLE, YOUR STORY</div>
+<h2>Make Every Look Count.</h2>
+<p>Explore fresh styles and find your next favourite look.</p>
+<a href="#shop" class="btn">SHOP COLLECTION</a>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="sectionHead"><div class="eyebrow">KIND WORDS</div><h2>Customer Experiences</h2><p>Sample reviews for this store demonstration.</p></div>
+<div class="reviews">
+<div class="review"><div class="stars">★★★★★</div><p>"Loved the style and the overall shopping experience. Looking forward to exploring more collections."</p><b>— Customer Review</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>"A clean and easy shopping experience. The collection looks modern and elegant."</p><b>— Customer Review</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>"Beautiful fashion inspiration and a simple way to place an order."</p><b>— Customer Review</b></div>
+</div>
+</div>
 </section>
 
 <section class="newsletter">
- <div class="eyebrow">A NOTE FROM ZUNAIR</div>
- <h2>Stay In The Know.</h2>
- <p>Join our community for collection updates and exclusive offers.</p>
- <form onsubmit="subscribe(event)">
-  <input type="email" id="email" placeholder="Your email address" required>
-  <button type="submit">SUBSCRIBE →</button>
- </form>
+<h2>Join Our Fashion Community</h2>
+<p>Subscribe for updates and new collection announcements.</p>
+<form onsubmit="newsletterSubmit(event)">
+<input type="email" required placeholder="Enter your email address">
+<button class="btn dark">SUBSCRIBE</button>
+</form>
 </section>
-
 </main>
 
-<footer id="contact">
-<div class="footer-grid">
- <div class="footer-brand">
-  <a href="#" class="logo">ZUNAIR<span>.</span></a>
-  <p style="max-width:270px;margin-top:20px">
-   A celebration of individuality, refined craftsmanship and timeless elegance. Discover your signature style with us.
-  </p>
- </div>
- <div>
-  <h4>EXPLORE</h4>
-  <p><a href="#">Home</a><br><a href="#shop">Shop All</a><br><a href="#collections">Collections</a><br><a href="#story">Our Story</a></p>
- </div>
- <div>
-  <h4>INFORMATION</h4>
-  <p><a href="#contact">Contact Us</a><br><a href="#contact">Shipping Policy</a><br><a href="#contact">Returns</a><br><a href="#contact">Privacy Policy</a></p>
- </div>
- <div>
-  <h4>GET IN TOUCH</h4>
-  <p>Pakistan<br>hello@zunairfashion.com<br>WhatsApp: +92 300 0000000</p>
- </div>
+<!-- Information Pages -->
+<section class="page" id="infoPage">
+<div class="container" id="infoContent"></div>
+</section>
+
+<footer>
+<div class="container">
+<div class="footerGrid">
+<div>
+<h3>ZUNAIR FASHION</h3>
+<p>Modern fashion. Timeless confidence.</p>
+<p>Discover a collection designed to make everyday style feel special.</p>
+<p style="margin-top:15px">WhatsApp: +92 326 7234027</p>
 </div>
-<div class="footer-bottom">
- <span>© 2026 ZUNAIR FASHION. ALL RIGHTS RESERVED.</span>
- <span>CRAFTED WITH ELEGANCE.</span>
+<div>
+<h4>QUICK LINKS</h4>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact Us</a>
+</div>
+<div>
+<h4>POLICIES</h4>
+<a href="#privacy">Privacy Policy</a>
+<a href="#terms">Terms & Conditions</a>
+<a href="#shipping">Shipping Policy</a>
+<a href="#returns">Return & Refund</a>
+</div>
+<div>
+<h4>HELP & SUPPORT</h4>
+<a href="#faq">FAQs</a>
+<a href="#contact">Customer Support</a>
+<a href="#orders">How to Order</a>
+</div>
+</div>
+<div class="copyright">© 2026 Zunair Fashion. All rights reserved. | Designed with care.</div>
 </div>
 </footer>
 
-<!-- Shopping Cart -->
-<div class="drawer-overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()">
- <div class="drawer">
-  <div class="drawer-head">
-   <h2>Your Shopping Bag</h2>
-   <button class="close-btn" onclick="closeCart()">×</button>
-  </div>
-  <div id="cartItems"></div>
-  <div class="cart-summary">
-   <div><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div>
-   <p style="font-size:10px;color:#777">Shipping calculated separately.</p>
-   <button class="checkout-btn" onclick="checkout()">PROCEED TO ORDER →</button>
-  </div>
- </div>
+<!-- Cart Drawer -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="cartDrawer" id="cartDrawer">
+<div class="drawerHead"><h2>Your Shopping Bag</h2><button class="close" onclick="closeCart()">×</button></div>
+<div id="cartItems"></div>
+<div class="cartTotal"><span>Total</span><span id="cartTotal">Rs. 0</span></div>
+<button class="btn" onclick="goCheckout()">PROCEED TO CHECKOUT</button>
+<p style="font-size:11px;color:#888;margin-top:15px">Orders are confirmed through WhatsApp. Payment and delivery arrangements are confirmed with the store.</p>
+</aside>
+
+<!-- Product Modal -->
+<div class="modal" id="productModal" onclick="if(event.target===this)closeModal()">
+<div class="modalBox">
+<button class="close" style="float:right" onclick="closeModal()">×</button>
+<div class="modalContent" id="modalContent"></div>
+</div>
 </div>
 
-<!-- Product Quick View -->
-<div class="product-modal" id="productModal" onclick="if(event.target===this)closeModal()">
- <div class="modal-content">
-  <button class="modal-close" onclick="closeModal()">×</button>
-  <img id="modalImage" src="" alt="Product">
-  <div class="modal-details">
-   <div class="eyebrow" id="modalCategory"></div>
-   <h2 id="modalName"></h2>
-   <strong id="modalPrice"></strong>
-   <p>A thoughtfully selected piece with refined details and timeless appeal. Discover premium style with Zunair Fashion.</p>
-   <button class="primary-btn" id="modalAdd">ADD TO BAG →</button>
-  </div>
- </div>
-</div>
-
-<div class="toast" id="toast">Added to your bag.</div>
+<div class="toast" id="toast"></div>
+<button class="backtop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
 
 <script>
+const WHATSAPP_NUMBER = "923267234027";
+
 const products = [
- {id:1,name:"The Signature Blazer",category:"Men",price:8500,label:"BESTSELLER",img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=85"},
- {id:2,name:"Classic Tailored Shirt",category:"Men",price:3900,label:"NEW ARRIVAL",img:"https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=800&q=85"},
- {id:3,name:"The Modern Trench Coat",category:"Women",price:9500,label:"EXCLUSIVE",img:"https://images.unsplash.com/photo-1548624149-f6c4e7c7f5e1?w=800&q=85"},
- {id:4,name:"Evening Elegance Dress",category:"Women",price:7200,label:"BESTSELLER",img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=85"},
- {id:5,name:"Classic Timepiece",category:"Accessories",price:6500,label:"SIGNATURE",img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=85"},
- {id:6,name:"Essential Leather Bag",category:"Accessories",price:5800,label:"NEW ARRIVAL",img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=85"},
- {id:7,name:"Urban Street Sneakers",category:"Men",price:4900,label:"TRENDING",img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=85"},
- {id:8,name:"The Everyday Sunglasses",category:"Accessories",price:2800,label:"ESSENTIAL",img:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=85"}
+{id:1,name:"Classic Black Outfit",category:"Men",price:3500,old:4200,image:"https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800",description:"A modern fashion look for everyday confidence."},
+{id:2,name:"Premium Casual Wear",category:"Men",price:2800,old:3400,image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800",description:"Comfortable casual style with a clean modern finish."},
+{id:3,name:"Elegant Fashion Look",category:"Women",price:3200,old:3900,image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800",description:"An elegant look for your everyday wardrobe."},
+{id:4,name:"Luxury Street Style",category:"Men",price:4200,old:4900,image:"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800",description:"A statement look inspired by modern street fashion."},
+{id:5,name:"Premium Summer Style",category:"Women",price:2500,old:3000,image:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800",description:"Fresh and relaxed style for the season."},
+{id:6,name:"Modern Fashion Wear",category:"Men",price:3900,old:4500,image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",description:"A versatile wardrobe essential."},
+{id:7,name:"Classic Watch",category:"Accessories",price:4500,old:5200,image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",description:"A timeless accessory to complete your look."},
+{id:8,name:"Fashion Accessories",category:"Accessories",price:1800,old:2200,image:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=800",description:"Finishing touches for a polished style."}
 ];
 
-let cart=[];
-try{cart=JSON.parse(localStorage.getItem("zunair_cart"))||[]}catch(e){cart=[]}
+let category="All";
+let cart=loadCart();
 
-function money(value){
- return "Rs. "+value.toLocaleString("en-PK");
+function loadCart(){
+ try{return JSON.parse(localStorage.getItem("zunairCart"))||[]}
+ catch(e){return []}
 }
-
+function saveCart(){
+ try{localStorage.setItem("zunairCart",JSON.stringify(cart))}
+ catch(e){}
+}
+function money(n){return "Rs. "+Number(n).toLocaleString("en-PK")}
+function toast(msg){
+ const t=document.getElementById("toast");
+ t.textContent=msg;t.classList.add("show");
+ setTimeout(()=>t.classList.remove("show"),2300);
+}
 function renderProducts(){
- const search=document.getElementById("search").value.toLowerCase();
- const filter=document.getElementById("filter").value;
- const list=products.filter(p=>
-  p.name.toLowerCase().includes(search)&&
-  (filter==="All"||p.category===filter)
- );
-
- document.getElementById("resultCount").textContent=
- list.length+" PIECES";
-
+ const q=document.getElementById("searchInput").value.toLowerCase();
+ const list=products.filter(p=>(category==="All"||p.category===category)&&p.name.toLowerCase().includes(q));
  document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`
-  <article class="product-card">
-   <div class="product-image">
-    <img src="${p.img}" alt="${p.name}" loading="lazy" onclick="showProduct(${p.id})">
-    <span class="product-label">${p.label}</span>
-    <button class="quick-add" onclick="addToCart(${p.id})">ADD TO BAG +</button>
-   </div>
-   <div class="product-info">
-    <div class="product-category">${p.category.toUpperCase()}</div>
-    <div class="product-name">${p.name}</div>
-    <div class="product-bottom">
-     <span class="product-price">${money(p.price)}</span>
-     <span class="product-rating">★★★★★</span>
-    </div>
-    <button class="mobile-add" onclick="addToCart(${p.id})">ADD TO BAG +</button>
-   </div>
-  </article>
- `).join(""):"<p>No products found. Try another search.</p>";
+ <article class="product">
+ <div class="productImage">
+ <img src="${p.image}" alt="${p.name}" loading="lazy">
+ <span class="tag">FEATURED</span>
+ <button class="quick" onclick="quickView(${p.id})">QUICK VIEW</button>
+ </div>
+ <div class="productInfo">
+ <h3>${p.name}</h3>
+ <div class="price">${money(p.price)} <span class="oldprice">${money(p.old)}</span></div>
+ <div class="productActions">
+ <button onclick="addCart(${p.id})">ADD TO BAG</button>
+ <button onclick="quickView(${p.id})">DETAILS</button>
+ </div>
+ </div>
+ </article>`).join(""):'<p class="empty">No products found. Try another search.</p>';
 }
-
-function setCategory(category){
- document.getElementById("filter").value=category;
+function setCategory(c,btn){
+ category=c;
+ document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+ if(btn)btn.classList.add("active");
+ else document.querySelectorAll(".filter").forEach(b=>{if(b.textContent===c)b.classList.add("active")});
  renderProducts();
 }
-
-function saveCart(){
- localStorage.setItem("zunair_cart",JSON.stringify(cart));
- updateCart();
-}
-
-function addToCart(id){
- let item=cart.find(x=>x.id===id);
+function addCart(id){
+ const p=products.find(x=>x.id===id);
+ const item=cart.find(x=>x.id===id);
  if(item)item.qty++;
- else cart.push({id,qty:1});
- saveCart();
- showToast("Added to your shopping bag.");
+ else cart.push({...p,qty:1});
+ saveCart();renderCart();toast("Product added to your bag");
 }
-
-function updateCart(){
- document.getElementById("cartCount").textContent=
- cart.reduce((s,i)=>s+i.qty,0);
-
- let total=0;
- document.getElementById("cartItems").innerHTML=cart.length?cart.map(i=>{
-  const p=products.find(x=>x.id===i.id);
-  if(!p)return "";
-  total+=p.price*i.qty;
-  return `
-   <div class="cart-row">
-    <img src="${p.img}" alt="${p.name}">
-    <div style="flex:1">
-     <h4>${p.name}</h4>
-     <p>${money(p.price)}</p>
-     <div class="quantity">
-      <button onclick="changeQty(${p.id},-1)">−</button>
-      <span>${i.qty}</span>
-      <button onclick="changeQty(${p.id},1)">+</button>
-     </div>
-     <button class="remove" onclick="removeItem(${p.id})">REMOVE</button>
-    </div>
-   </div>`;
- }).join(""):`<div class="empty-cart">Your shopping bag is currently empty.<br><br>Discover something beautiful.</div>`;
-
- document.getElementById("cartTotal").textContent=money(total);
-}
-
-function changeQty(id,amount){
- const item=cart.find(i=>i.id===id);
+function updateQty(id,n){
+ const item=cart.find(x=>x.id===id);
  if(!item)return;
- item.qty+=amount;
- if(item.qty<=0)cart=cart.filter(i=>i.id!==id);
- saveCart();
+ item.qty+=n;
+ if(item.qty<=0)cart=cart.filter(x=>x.id!==id);
+ saveCart();renderCart();
 }
-
 function removeItem(id){
- cart=cart.filter(i=>i.id!==id);
- saveCart();
+ cart=cart.filter(x=>x.id!==id);
+ saveCart();renderCart();toast("Product removed");
 }
-
+function renderCart(){
+ const count=cart.reduce((s,p)=>s+p.qty,0);
+ const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+ document.getElementById("cartCount").textContent=count;
+ document.getElementById("cartTotal").textContent=money(total);
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(p=>`
+ <div class="cartLine">
+ <img src="${p.image}" alt="${p.name}">
+ <div style="flex:1">
+ <h4>${p.name}</h4><p>${money(p.price)}</p>
+ <div class="qty">
+ <button onclick="updateQty(${p.id},-1)">−</button>
+ <span>${p.qty}</span>
+ <button onclick="updateQty(${p.id},1)">+</button>
+ <button class="remove" onclick="removeItem(${p.id})">Remove</button>
+ </div>
+ </div>
+ </div>`).join(""):'<div class="empty">Your shopping bag is empty.</div>';
+}
 function openCart(){
- document.getElementById("cartOverlay").classList.add("open");
+ document.getElementById("cartDrawer").classList.add("open");
+ document.getElementById("overlay").classList.add("show");
 }
 function closeCart(){
- document.getElementById("cartOverlay").classList.remove("open");
+ document.getElementById("cartDrawer").classList.remove("open");
+ document.getElementById("overlay").classList.remove("show");
 }
-
-function showProduct(id){
+function quickView(id){
  const p=products.find(x=>x.id===id);
- document.getElementById("modalImage").src=p.img;
- document.getElementById("modalName").textContent=p.name;
- document.getElementById("modalCategory").textContent=p.category;
- document.getElementById("modalPrice").textContent=money(p.price);
- document.getElementById("modalAdd").onclick=()=>{
-  addToCart(id);closeModal();
+ document.getElementById("modalContent").innerHTML=`
+ <img src="${p.image}" alt="${p.name}">
+ <div><div class="eyebrow">${p.category} COLLECTION</div>
+ <h2>${p.name}</h2><div class="price">${money(p.price)}</div>
+ <p>${p.description}</p>
+ <p>Product images, descriptions and prices are sample demo content. Confirm actual product details with the store.</p>
+ <button class="btn" onclick="addCart(${p.id});closeModal()">ADD TO BAG</button></div>`;
+ document.getElementById("productModal").classList.add("show");
+}
+function closeModal(){document.getElementById("productModal").classList.remove("show")}
+function toggleMenu(){document.getElementById("navlinks").classList.toggle("open")}
+function goCheckout(){
+ if(!cart.length){toast("Your bag is empty");return}
+ closeCart();showPage("orders");
+}
+function newsletterSubmit(e){
+ e.preventDefault();
+ toast("Thanks! Newsletter signup is a demo and is not saved.");
+ e.target.reset();
+}
+function showPage(id){
+ document.getElementById("homePage").style.display="none";
+ document.getElementById("infoPage").classList.add("active");
+ const content=document.getElementById("infoContent");
+ const pages={
+ privacy:`<h1>Privacy Policy</h1>
+ <p><b>Last updated: December 2026</b></p>
+ <p>Zunair Fashion respects your privacy. This page explains how information may be used when you browse this demonstration website or contact the store.</p>
+ <h2>Information You Provide</h2><p>If you place an order through WhatsApp, the details you choose to send, such as your name, phone number, delivery address and order details, are shared directly with the store through WhatsApp.</p>
+ <h2>How Information Is Used</h2><p>Information shared with the store may be used to respond to enquiries, confirm orders and arrange delivery.</p>
+ <h2>Cookies and Storage</h2><p>This demo uses your browser's local storage to remember your shopping cart on your device. It does not operate a central customer database.</p>
+ <h2>Third-Party Services</h2><p>External services such as WhatsApp, Google Fonts and image providers may have their own privacy policies and practices.</p>
+ <h2>Contact</h2><p>For privacy questions, contact the store through WhatsApp at +92 326 7234027.</p>
+ <p><b>Note:</b> This is a starter policy for a demonstration website and should be reviewed and adapted to the real business and its actual data practices before launch.</p>`,
+ terms:`<h1>Terms & Conditions</h1>
+ <p><b>Last updated: December 2026</b></p>
+ <p>By using this website, you agree to use it responsibly and to confirm order details with Zunair Fashion before purchase.</p>
+ <h2>Products and Pricing</h2><p>Product names, images, descriptions and prices shown on this demo are illustrative samples. Actual availability, prices, sizes and colours must be confirmed by the store.</p>
+ <h2>Orders</h2><p>Submitting an order through WhatsApp is a request for confirmation, not an automatic completed purchase. The store should confirm the final price, availability, delivery charges and payment method.</p>
+ <h2>Payments</h2><p>This demo does not collect online payments or card information.</p>
+ <h2>Website Content</h2><p>Website content may be updated as the store develops. Do not misuse or attempt to disrupt the website.</p>
+ <h2>Contact</h2><p>WhatsApp: +92 326 7234027.</p>`,
+ shipping:`<h1>Shipping Policy</h1>
+ <p>Delivery arrangements are confirmed directly with the customer after the order request is received.</p>
+ <h2>Delivery Address</h2><p>Please provide a complete and accurate address, including city and contact number.</p>
+ <h2>Delivery Charges and Time</h2><p>Delivery charges and estimated delivery time depend on the destination and courier availability. The store must confirm these details before dispatch.</p>
+ <h2>Order Updates</h2><p>Customers can contact the store through WhatsApp for order updates.</p>
+ <p><b>Note:</b> Delivery arrangements on this demo are not connected to a courier service.</p>`,
+ returns:`<h1>Return & Refund Policy</h1>
+ <p>For a real purchase, please contact the store to confirm the applicable return and exchange terms before placing an order.</p>
+ <h2>Before Ordering</h2><p>Confirm the product, size, colour, price and delivery details with the store.</p>
+ <h2>Damaged or Incorrect Items</h2><p>If an item arrives damaged or differs from the confirmed order, contact the store promptly and share relevant details.</p>
+ <h2>Refunds and Exchanges</h2><p>Any return, exchange or refund request must be reviewed and confirmed by the store according to its actual policy and applicable law.</p>
+ <p><b>Note:</b> This is sample policy text. The business must define its actual return window, conditions, exclusions and refund process before accepting customer orders.</p>`,
+ faq:`<h1>Frequently Asked Questions</h1>
+ <details class="faqItem"><summary>How can I place an order?</summary><p>Add products to your bag, open checkout and submit your details through WhatsApp.</p></details>
+ <details class="faqItem"><summary>Is online payment available?</summary><p>No. This demo does not collect online payments. Payment arrangements must be confirmed with the store.</p></details>
+ <details class="faqItem"><summary>How can I confirm product availability?</summary><p>Send the product details to the store on WhatsApp before confirming your order.</p></details>
+ <details class="faqItem"><summary>How much is delivery?</summary><p>Delivery charges depend on your location and will be confirmed by the store.</p></details>
+ <details class="faqItem"><summary>Can I change my order?</summary><p>Contact the store as soon as possible. Changes depend on whether the order has been processed.</p></details>
+ <details class="faqItem"><summary>How can I contact support?</summary><p>WhatsApp: +92 326 7234027.</p></details>`,
+ contact:`<h1>Contact Us</h1><p>We would love to hear from you. For product questions and order enquiries, contact our store.</p>
+ <h2>Customer Support</h2><p>WhatsApp: <a href="https://wa.me/${WHATSAPP_NUMBER}" target="_blank">+92 326 7234027</a></p>
+ <p>Business hours: To be confirmed by the store.</p>
+ <p>You can also use the contact form below to open a WhatsApp message.</p>
+ <div class="formBox"><form onsubmit="contactSubmit(event)">
+ <label>Your Name</label><input id="contactName" required>
+ <label>Your Email</label><input id="contactEmail" type="email" required>
+ <label>Your Message</label><textarea id="contactMessage" required></textarea>
+ <button class="btn" type="submit">SEND MESSAGE ON WHATSAPP</button>
+ </form></div>`,
+ orders:`<h1>Checkout</h1><p>Please enter your details. Your order will be sent to the store through WhatsApp for confirmation.</p>
+ <div class="formBox">
+ <div id="checkoutSummary"></div>
+ <form onsubmit="submitOrder(event)">
+ <label>Full Name *</label><input id="customerName" required maxlength="80" placeholder="Your full name">
+ <label>Mobile Number *</label><input id="customerPhone" required type="tel" maxlength="20" placeholder="03XXXXXXXXX">
+ <label>Email (Optional)</label><input id="customerEmail" type="email" placeholder="you@example.com">
+ <label>Complete Delivery Address *</label><textarea id="customerAddress" required maxlength="400" placeholder="House, street, city and area"></textarea>
+ <label>Payment Preference</label><select id="payment"><option>Cash on Delivery (confirm with store)</option><option>Other - discuss on WhatsApp</option></select>
+ <label>Order Notes (Optional)</label><textarea id="orderNotes" placeholder="Size, colour or other instructions"></textarea>
+ <button class="btn" type="submit">PLACE ORDER ON WHATSAPP</button>
+ </form>
+ </div>`,
  };
- document.getElementById("productModal").classList.add("open");
+ content.innerHTML=pages[id]||pages.privacy;
+ window.scrollTo({top:0,behavior:"smooth"});
 }
-function closeModal(){
- document.getElementById("productModal").classList.remove("open");
+function contactSubmit(e){
+ e.preventDefault();
+ const name=document.getElementById("contactName").value.trim();
+ const email=document.getElementById("contactEmail").value.trim();
+ const msg=document.getElementById("contactMessage").value.trim();
+ const text=`Hello Zunair Fashion. My name is ${name}. Email: ${email}. Message: ${msg}`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text),"_blank");
 }
-
-function checkout(){
- if(!cart.length){
-  showToast("Your bag is empty.");
-  return;
+function submitOrder(e){
+ e.preventDefault();
+ if(!cart.length){toast("Your cart is empty");return}
+ const name=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const email=document.getElementById("customerEmail").value.trim();
+ const address=document.getElementById("customerAddress").value.trim();
+ const payment=document.getElementById("payment").value;
+ const notes=document.getElementById("orderNotes").value.trim();
+ const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+ let lines=cart.map(p=>`${p.name} x ${p.qty} = Rs. ${p.price*p.qty}`).join("\n");
+ const message=`NEW ORDER - ZUNAIR FASHION\n\nCustomer: ${name}\nPhone: ${phone}\nEmail: ${email||"Not provided"}\nDelivery Address: ${address}\n\nORDER DETAILS:\n${lines}\n\nTOTAL: Rs. ${total}\nPayment Preference: ${payment}\nNotes: ${notes||"None"}\n\nPlease confirm availability, delivery charges and final order details.`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+function newsletterSubmit(e){
+ e.preventDefault();
+ toast("Thanks! Newsletter signup is a demo and is not saved.");
+ e.target.reset();
+}
+function route(){
+ const id=location.hash.replace("#","");
+ if(["privacy","terms","shipping","returns","faq","contact","orders"].includes(id)){
+ showPage(id);
+ }else{
+ document.getElementById("homePage").style.display="block";
+ document.getElementById("infoPage").classList.remove("active");
+ if(id==="shop"||id==="about"||id==="home"){
+ setTimeout(()=>document.getElementById(id)?.scrollIntoView({behavior:"smooth"}),50);
  }
-
- // Replace with the store owner's WhatsApp number.
- const phone="923000000000";
- const lines=cart.map(i=>{
-  const p=products.find(x=>x.id===i.id);
-  return `${p.name} x ${i.qty} - ${money(p.price*i.qty)}`;
- });
- const total=cart.reduce((s,i)=>s+products.find(p=>p.id===i.id).price*i.qty,0);
- const message="Hello Zunair Fashion! I would like to place an order:\n\n"+
- lines.join("\n")+"\n\nTotal: "+money(total)+
- "\n\nPlease confirm my order.";
- window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+ }
+ document.getElementById("navlinks").classList.remove("open");
 }
-
-let toastTimer;
-function showToast(message){
- const toast=document.getElementById("toast");
- toast.textContent=message;
- toast.classList.add("show");
- clearTimeout(toastTimer);
- toastTimer=setTimeout(()=>toast.classList.remove("show"),2500);
-}
-
-function subscribe(event){
- event.preventDefault();
- showToast("Thank you for joining Zunair!");
- document.getElementById("email").value="";
-}
-
+window.addEventListener("hashchange",route);
 renderProducts();
-updateCart();
+renderCart();
+route();
 </script>
 </body>
 </html>
